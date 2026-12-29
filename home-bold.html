@@ -24,8 +24,8 @@ p{margin:0 0 16px}
 .btn-dark{background:#0A0B0D;color:#fff;border-color:#0A0B0D}
 section{padding:100px 0}
 /* hero */
-.hero{min-height:760px;display:flex;align-items:center;background:#0A0B0D url('https://files.leadconnectorhq.com/file/6b32e0a399272d43056dee4c/01-homepage-hero.png') center right/cover no-repeat;border-bottom:6px solid var(--red)}
-.hero .copy{max-width:660px}
+/*hero*/.hero{min-height:760px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(10,11,13,.92) 0%,rgba(10,11,13,.7) 38%,rgba(10,11,13,0) 62%),#0A0B0D url('https://files.leadconnectorhq.com/file/6b32e0a399272d43056dee4c/01-homepage-hero.png') center right/cover no-repeat;border-bottom:6px solid var(--red)}
+.hero .wrap{max-width:1440px;width:100%}.hero .copy{max-width:600px}
 /* tiles */
 .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px}
 .tile{display:block;text-decoration:none;background:var(--panel);border-bottom:4px solid var(--red)}
@@ -79,7 +79,7 @@ footer.site{background:#050607;border-top:4px solid var(--red);padding:48px 0;fo
 @media (max-width:900px){
  h1{font-size:54px}h2{font-size:38px}h3{font-size:24px}
  section{padding:64px 0}.band-red{padding:64px 0}
- .hero{min-height:620px;background-position:72% center}
+ .hero{min-height:620px;background-position:72% center}.hero .copy{max-width:100%}
  .tiles,.eps{grid-template-columns:1fr 1fr}
  .split,.featured,.partners,.pillars,.vids,.final{grid-template-columns:1fr}
  .featured .t{padding:28px}.final > div{padding:64px 28px}
